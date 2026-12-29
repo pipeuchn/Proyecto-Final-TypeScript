@@ -1,25 +1,25 @@
 # Proyecto final: TypeScript
 
-Proyecto final de la asignatura **Algoritmos y Paradigmas de Programación**: investigación, análisis y experimentación con el lenguaje de programación **TypeScript**.
+Proyecto final de la asignatura **Algoritmos y Paradigmas**: investigación, análisis y experimentación con el lenguaje de programación **TypeScript**.
 
-| | |
-| --- | --- |
-| **Autor** | Felipe Ulloa |
-| **Lenguaje** | TypeScript (versión 7.x; ver `package.json`) |
-| **Entorno de ejecución** | Node.js v26.15.1 (versión usada en el desarrollo; mínimo 22.18) |
-| **Dependencias** | Ninguna de ejecución. `typescript` como dependencia de desarrollo, solo para verificar tipos |
+|                          |                                                                                              |
+| ------------------------ | -------------------------------------------------------------------------------------------- |
+| **Autor**                | Felipe Ulloa                                                                                 |
+| **Lenguaje**             | TypeScript (versión 7.x; ver `package.json`)                                                 |
+| **Entorno de ejecución** | Node.js v26.15.1 (versión usada en el desarrollo; mínimo 22.18)                              |
+| **Dependencias**         | Ninguna de ejecución. `typescript` como dependencia de desarrollo, solo para verificar tipos |
 
 ## Contenido
 
-| Producto | Ubicación |
-| --- | --- |
-| Informe de investigación | [`Informe/informe.pdf`](Informe/informe.pdf) |
-| Tutorial de uso | [`Tutorial/README.md`](Tutorial/README.md) |
-| Ejemplos de programación (6) | [`Ejemplos/`](Ejemplos/README.md): [01](Ejemplos/ejemplo01/README.md) · [02](Ejemplos/ejemplo02/README.md) · [03](Ejemplos/ejemplo03/README.md) · [04](Ejemplos/ejemplo04/README.md) · [05](Ejemplos/ejemplo05/README.md) · [06](Ejemplos/ejemplo06/README.md) |
-| Secuencia de ejercicios (5) | [`Ejercicios/`](Ejercicios/): [01](Ejercicios/ejercicio01/README.md) · [02](Ejercicios/ejercicio02/README.md) · [03](Ejercicios/ejercicio03/README.md) · [04](Ejercicios/ejercicio04/README.md) · [05](Ejercicios/ejercicio05/README.md) |
-| Soluciones de los ejercicios | [`Soluciones/`](Soluciones/): `solucion01` a `solucion05` |
-| Referencias y material de apoyo | [`Referencias/README.md`](Referencias/README.md) |
-| Presentación | PDF entregado por separado |
+| Producto                        | Ubicación                                                                                                                                                                                                                                                      |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Informe de investigación        | [`Informe/informe.pdf`](Informe/informe.pdf)                                                                                                                                                                                                                   |
+| Tutorial de uso                 | [`Tutorial/README.md`](Tutorial/README.md)                                                                                                                                                                                                                     |
+| Ejemplos de programación (6)    | [`Ejemplos/`](Ejemplos/README.md): [01](Ejemplos/ejemplo01/README.md) · [02](Ejemplos/ejemplo02/README.md) · [03](Ejemplos/ejemplo03/README.md) · [04](Ejemplos/ejemplo04/README.md) · [05](Ejemplos/ejemplo05/README.md) · [06](Ejemplos/ejemplo06/README.md) |
+| Secuencia de ejercicios (5)     | [`Ejercicios/`](Ejercicios/): [01](Ejercicios/ejercicio01/README.md) · [02](Ejercicios/ejercicio02/README.md) · [03](Ejercicios/ejercicio03/README.md) · [04](Ejercicios/ejercicio04/README.md) · [05](Ejercicios/ejercicio05/README.md)                       |
+| Soluciones de los ejercicios    | [`Soluciones/`](Soluciones/): `solucion01` a `solucion05`                                                                                                                                                                                                      |
+| Referencias y material de apoyo | [`Referencias/README.md`](Referencias/README.md)                                                                                                                                                                                                               |
+| Presentación                    | PDF entregado por separado                                                                                                                                                                                                                                     |
 
 ## Estructura del repositorio
 
@@ -48,8 +48,8 @@ node -v
 ## Instalación
 
 ```bash
-git clone <URL-DEL-REPOSITORIO>
-cd <NOMBRE-DEL-REPOSITORIO>
+git clone https://github.com/pipeuchn/Proyecto-Final-TypeScript.git
+cd Proyecto-Final-TypeScript
 npm install
 ```
 
