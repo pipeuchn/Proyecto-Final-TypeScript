@@ -5,7 +5,7 @@ Proyecto final de la asignatura **Algoritmos y Paradigmas**: investigación, an�
 |                          |                                                                                              |
 | ------------------------ | -------------------------------------------------------------------------------------------- |
 | **Autor**                | Felipe Ulloa                                                                                 |
-| **Lenguaje**             | TypeScript (versión 7.x; ver `package.json`)                                                 |
+| **Lenguaje**             | TypeScript (versión 7.1.2)                                                 |
 | **Entorno de ejecución** | Node.js v26.15.1 (versión usada en el desarrollo; mínimo 22.18)                              |
 | **Dependencias**         | Ninguna de ejecución. `typescript` como dependencia de desarrollo, solo para verificar tipos |
 
@@ -13,7 +13,7 @@ Proyecto final de la asignatura **Algoritmos y Paradigmas**: investigación, an�
 
 | Producto                        | Ubicación                                                                                                                                                                                                                                                      |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Informe de investigación        | [`Informe/informe.pdf`](Informe/informe.pdf)                                                                                                                                                                                                                   |
+| Informe de investigación        | [`Informe/informe.pdf`](Informe/Informe.pdf)                                                                                                                                                                                                                   |
 | Tutorial de uso                 | [`Tutorial/README.md`](Tutorial/README.md)                                                                                                                                                                                                                     |
 | Ejemplos de programación (6)    | [`Ejemplos/`](Ejemplos/README.md): [01](Ejemplos/ejemplo01/README.md) · [02](Ejemplos/ejemplo02/README.md) · [03](Ejemplos/ejemplo03/README.md) · [04](Ejemplos/ejemplo04/README.md) · [05](Ejemplos/ejemplo05/README.md) · [06](Ejemplos/ejemplo06/README.md) |
 | Secuencia de ejercicios (5)     | [`Ejercicios/`](Ejercicios/): [01](Ejercicios/ejercicio01/README.md) · [02](Ejercicios/ejercicio02/README.md) · [03](Ejercicios/ejercicio03/README.md) · [04](Ejercicios/ejercicio04/README.md) · [05](Ejercicios/ejercicio05/README.md)                       |
