@@ -101,7 +101,7 @@ Si no aparece ningún mensaje, no hay errores de tipos. La configuración está 
 
 ## Declaración de uso de inteligencia artificial
 
-Se usó **Claude (Anthropic)** como asistente para organizar y redactar partes del informe, proponer ejemplos y ejercicios, y buscar y dar formato IEEE a las fuentes. El código de los ejemplos y de las soluciones fue escrito, ejecutado y verificado por el autor, y los resultados esperados de los README provienen de esas ejecuciones. El detalle de la contribución y de los mecanismos de verificación está en la sección 12 del informe.
+Se usó **Claude (Anthropic)** como asistente para organizar y redactar partes del informe, proponer ejemplos y ejercicios, y buscar y dar formato IEEE a las fuentes. El código de los ejemplos y de las soluciones fue escrito, ejecutado y verificado por el autor, y los resultados esperados de los README provienen de esas ejecuciones. El detalle de la contribución y de los mecanismos de verificación está en la sección 11 del informe.
 
 ## Referencias
 
